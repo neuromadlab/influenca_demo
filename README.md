@@ -3,10 +3,14 @@ Influenca (Neuser et al., 2023) in an open-source software for gamified assessme
 
 ## Project Structure
 ```
-├── buttons/       # images for device selection
-├── data/          # saved data files (example file is provided)
-├── resources/     # introduction slides and images of level compounds
-├── stimuli/       # .xlsx file containing EMA questions
+├── buttons/                                 # images for device selection
+├── data/                                    # saved data files (example file is provided)
+├── resources/                               # introduction slides and images of level compounds
+├── stimuli/                                 # .xlsx files containing EMA questions and instructions
+├── index.html                               # web page that launches the experiment
+├── Influenca_EMA_demo.js                    # compiled PsychoJS experiment
+├── Influenca_EMA_demo.psyexp                # PsychoPy Builder source file
+├── Influenca_EMA_demo-legacy-browsers.js    # version for older browsers
 └── README.md
 ```
 
